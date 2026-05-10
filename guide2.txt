@@ -1,0 +1,21 @@
+Compile:
+gcc program.c
+
+Run:
+./a.out
+
+Example:
+Enter number of vertices: 4
+Enter adjacency matrix:
+0 1 1 1
+1 0 1 0
+1 1 0 1
+1 0 1 0
+Enter number of colors: 3
+
+Output:
+Solution Exists:
+Vertex 0 ---> Color 1
+Vertex 1 ---> Color 2
+Vertex 2 ---> Color 3
+Vertex 3 ---> Color 2
